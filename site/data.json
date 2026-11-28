@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:57:42+00:00",
+ "updated": "2026-11-28T21:43:49+00:00",
  "season": "2026/27",
  "clubName": "TSV Dettingen",
  "clubUrl": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubInfoDisplay?club=3939",
@@ -30,25 +30,25 @@
     {
      "rank": 1,
      "team": "TSV Nusplingen",
-     "m": 6,
-     "w": 6,
+     "m": 7,
+     "w": 7,
      "d": 0,
      "l": 0,
-     "games": "54:13",
-     "diff": "+41",
-     "pts": "12:0",
+     "games": "63:17",
+     "diff": "+46",
+     "pts": "14:0",
      "mark": "up"
     },
     {
      "rank": 2,
      "team": "TTC Grosselfingen",
-     "m": 5,
+     "m": 6,
      "w": 5,
      "d": 0,
-     "l": 0,
-     "games": "45:26",
-     "diff": "+19",
-     "pts": "10:0",
+     "l": 1,
+     "games": "49:35",
+     "diff": "+14",
+     "pts": "10:2",
      "mark": "rup"
     },
     {
@@ -86,13 +86,13 @@
     },
     {
      "rank": 6,
-     "team": "TSV Nusplingen II",
+     "team": "SV Tübingen",
      "m": 5,
      "w": 2,
      "d": 0,
      "l": 3,
-     "games": "32:35",
-     "diff": "-3",
+     "games": "29:36",
+     "diff": "-7",
      "pts": "4:6"
     },
     {
@@ -109,14 +109,14 @@
     },
     {
      "rank": 8,
-     "team": "SV Tübingen",
-     "m": 4,
-     "w": 1,
+     "team": "TSV Nusplingen II",
+     "m": 6,
+     "w": 2,
      "d": 0,
-     "l": 3,
-     "games": "20:29",
-     "diff": "-9",
-     "pts": "2:6",
+     "l": 4,
+     "games": "39:44",
+     "diff": "-5",
+     "pts": "4:8",
      "mark": "down"
     },
     {
@@ -157,13 +157,13 @@
     {
      "rank": 2,
      "team": "TSV Dettingen II",
-     "m": 7,
+     "m": 8,
      "w": 4,
      "d": 1,
-     "l": 2,
-     "games": "53:41",
-     "diff": "+12",
-     "pts": "9:5",
+     "l": 3,
+     "games": "60:50",
+     "diff": "+10",
+     "pts": "9:7",
      "mark": "rup"
     },
     {
@@ -202,13 +202,13 @@
     {
      "rank": 6,
      "team": "TTC Reutlingen III",
-     "m": 5,
-     "w": 1,
+     "m": 6,
+     "w": 2,
      "d": 2,
      "l": 2,
-     "games": "35:39",
-     "diff": "-4",
-     "pts": "4:6"
+     "games": "44:46",
+     "diff": "-2",
+     "pts": "6:6"
     },
     {
      "rank": 7,
@@ -282,6 +282,17 @@
     },
     {
      "rank": 3,
+     "team": "TTV Reicheneck",
+     "m": 7,
+     "w": 4,
+     "d": 0,
+     "l": 3,
+     "games": "47:41",
+     "diff": "+6",
+     "pts": "8:6"
+    },
+    {
+     "rank": 4,
      "team": "TV Neuhausen II",
      "m": 7,
      "w": 3,
@@ -292,7 +303,7 @@
      "pts": "8:6"
     },
     {
-     "rank": 4,
+     "rank": 5,
      "team": "TTC Reutlingen IV",
      "m": 7,
      "w": 4,
@@ -303,37 +314,26 @@
      "pts": "8:6"
     },
     {
-     "rank": 5,
-     "team": "SV Rommelsbach III",
-     "m": 5,
-     "w": 3,
-     "d": 0,
-     "l": 2,
-     "games": "28:23",
-     "diff": "+5",
-     "pts": "6:4"
-    },
-    {
      "rank": 6,
-     "team": "TTV Reicheneck",
+     "team": "SV Rommelsbach III",
      "m": 6,
      "w": 3,
      "d": 0,
      "l": 3,
-     "games": "38:37",
-     "diff": "+1",
+     "games": "32:32",
+     "diff": "0",
      "pts": "6:6"
     },
     {
      "rank": 7,
      "team": "TSV Dettingen III",
-     "m": 6,
+     "m": 7,
      "w": 1,
-     "d": 0,
+     "d": 1,
      "l": 5,
-     "games": "12:51",
+     "games": "20:59",
      "diff": "-39",
-     "pts": "2:10"
+     "pts": "3:11"
     },
     {
      "rank": 8,
@@ -350,13 +350,13 @@
     {
      "rank": 9,
      "team": "TSV Sickenhausen II",
-     "m": 6,
+     "m": 7,
      "w": 0,
-     "d": 1,
+     "d": 2,
      "l": 5,
-     "games": "20:53",
+     "games": "28:61",
      "diff": "-33",
-     "pts": "1:11",
+     "pts": "2:12",
      "mark": "down"
     }
    ]
@@ -373,13 +373,13 @@
     {
      "rank": 1,
      "team": "TSV Riederich II",
-     "m": 4,
-     "w": 4,
+     "m": 5,
+     "w": 5,
      "d": 0,
      "l": 0,
-     "games": "36:15",
-     "diff": "+21",
-     "pts": "8:0",
+     "games": "45:16",
+     "diff": "+29",
+     "pts": "10:0",
      "mark": "up"
     },
     {
@@ -452,13 +452,13 @@
     {
      "rank": 8,
      "team": "TSV Sondelfingen IV",
-     "m": 4,
+     "m": 5,
      "w": 0,
      "d": 0,
-     "l": 4,
-     "games": "16:36",
-     "diff": "-20",
-     "pts": "0:8"
+     "l": 5,
+     "games": "17:45",
+     "diff": "-28",
+     "pts": "0:10"
     }
    ]
   },
@@ -484,6 +484,17 @@
     },
     {
      "rank": 2,
+     "team": "TSV Sickenhausen III",
+     "m": 6,
+     "w": 4,
+     "d": 1,
+     "l": 1,
+     "games": "41:19",
+     "diff": "+22",
+     "pts": "9:3"
+    },
+    {
+     "rank": 3,
      "team": "EK Lustnau II",
      "m": 5,
      "w": 3,
@@ -494,7 +505,7 @@
      "pts": "8:2"
     },
     {
-     "rank": 3,
+     "rank": 4,
      "team": "SV Tübingen IV",
      "m": 6,
      "w": 3,
@@ -503,17 +514,6 @@
      "games": "43:17",
      "diff": "+26",
      "pts": "8:4"
-    },
-    {
-     "rank": 4,
-     "team": "TSV Sickenhausen III",
-     "m": 5,
-     "w": 3,
-     "d": 1,
-     "l": 1,
-     "games": "33:17",
-     "diff": "+16",
-     "pts": "7:3"
     },
     {
      "rank": 5,
@@ -551,13 +551,13 @@
     {
      "rank": 8,
      "team": "TB Metzingen IV",
-     "m": 6,
+     "m": 7,
      "w": 1,
      "d": 0,
-     "l": 5,
-     "games": "24:36",
-     "diff": "-12",
-     "pts": "2:10"
+     "l": 6,
+     "games": "26:44",
+     "diff": "-18",
+     "pts": "2:12"
     }
    ]
   },
@@ -1128,17 +1128,6 @@
   {
    "d": "2026-11-28",
    "t": "18:00",
-   "f": [],
-   "lg": "E BK",
-   "h": "TTC Reutlingen III",
-   "a": "TSV Dettingen II",
-   "r": "",
-   "n": "",
-   "u": ""
-  },
-  {
-   "d": "2026-11-28",
-   "t": "18:00",
    "f": [
     "t",
     "v"
@@ -1146,9 +1135,20 @@
    "lg": "E KLA",
    "h": "TSV Sickenhausen II",
    "a": "TSV Dettingen III",
-   "r": "",
+   "r": "8:8",
    "n": "",
-   "u": ""
+   "u": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubMeetingReport?meeting=16124580&championship=SK+Bez.+AL+26%2F27&club=3939&group=528666"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "18:00",
+   "f": [],
+   "lg": "E BK",
+   "h": "TTC Reutlingen III",
+   "a": "TSV Dettingen II",
+   "r": "9:7",
+   "n": "",
+   "u": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubMeetingReport?meeting=16004406&championship=SK+Bez.+AL+26%2F27&club=3939&group=528659"
   },
   {
    "d": "2026-12-03",
