@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:18:44+00:00",
+ "updated": "2026-11-29T21:43:22+00:00",
  "season": "2026/27",
  "clubName": "TSV Dettingen",
  "clubUrl": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubInfoDisplay?club=3939",
@@ -179,6 +179,17 @@
     },
     {
      "rank": 4,
+     "team": "SV Rommelsbach II",
+     "m": 7,
+     "w": 4,
+     "d": 0,
+     "l": 3,
+     "games": "49:40",
+     "diff": "+9",
+     "pts": "8:6"
+    },
+    {
+     "rank": 5,
      "team": "TV Neuhausen",
      "m": 7,
      "w": 4,
@@ -189,7 +200,7 @@
      "pts": "8:6"
     },
     {
-     "rank": 5,
+     "rank": 6,
      "team": "TTC Reutlingen II",
      "m": 8,
      "w": 3,
@@ -200,26 +211,15 @@
      "pts": "8:8"
     },
     {
-     "rank": 6,
-     "team": "SV Rommelsbach II",
-     "m": 6,
-     "w": 3,
-     "d": 0,
-     "l": 3,
-     "games": "40:38",
-     "diff": "+2",
-     "pts": "6:6"
-    },
-    {
      "rank": 7,
      "team": "TTC Reutlingen III",
-     "m": 6,
+     "m": 7,
      "w": 2,
      "d": 2,
-     "l": 2,
-     "games": "44:46",
-     "diff": "-2",
-     "pts": "6:6"
+     "l": 3,
+     "games": "46:55",
+     "diff": "-9",
+     "pts": "6:8"
     },
     {
      "rank": 8,
@@ -518,13 +518,13 @@
     {
      "rank": 5,
      "team": "TSV Grafenberg II",
-     "m": 5,
-     "w": 2,
+     "m": 6,
+     "w": 3,
      "d": 0,
      "l": 3,
-     "games": "21:29",
-     "diff": "-8",
-     "pts": "4:6"
+     "games": "27:33",
+     "diff": "-6",
+     "pts": "6:6"
     },
     {
      "rank": 6,
@@ -540,13 +540,13 @@
     {
      "rank": 7,
      "team": "SSV Reutlingen IV",
-     "m": 5,
+     "m": 6,
      "w": 1,
      "d": 0,
-     "l": 4,
-     "games": "7:43",
-     "diff": "-36",
-     "pts": "2:8"
+     "l": 5,
+     "games": "11:49",
+     "diff": "-38",
+     "pts": "2:10"
     },
     {
      "rank": 8,
