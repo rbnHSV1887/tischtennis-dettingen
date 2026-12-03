@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:47:15+00:00",
+ "updated": "2026-12-03T07:05:49+00:00",
  "season": "2026/27",
  "clubName": "TSV Dettingen",
  "clubUrl": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubInfoDisplay?club=3939",
@@ -473,6 +473,17 @@
    "table": [
     {
      "rank": 1,
+     "team": "SV Tübingen IV",
+     "m": 7,
+     "w": 4,
+     "d": 2,
+     "l": 1,
+     "games": "49:21",
+     "diff": "+28",
+     "pts": "10:4"
+    },
+    {
+     "rank": 2,
      "team": "TTV Reicheneck II",
      "m": 5,
      "w": 4,
@@ -483,7 +494,7 @@
      "pts": "9:1"
     },
     {
-     "rank": 2,
+     "rank": 3,
      "team": "TSV Sickenhausen III",
      "m": 6,
      "w": 4,
@@ -494,7 +505,7 @@
      "pts": "9:3"
     },
     {
-     "rank": 3,
+     "rank": 4,
      "team": "EK Lustnau II",
      "m": 5,
      "w": 3,
@@ -505,26 +516,15 @@
      "pts": "8:2"
     },
     {
-     "rank": 4,
-     "team": "SV Tübingen IV",
-     "m": 6,
-     "w": 3,
-     "d": 2,
-     "l": 1,
-     "games": "43:17",
-     "diff": "+26",
-     "pts": "8:4"
-    },
-    {
      "rank": 5,
      "team": "TSV Grafenberg II",
-     "m": 6,
+     "m": 7,
      "w": 3,
      "d": 0,
-     "l": 3,
-     "games": "27:33",
-     "diff": "-6",
-     "pts": "6:6"
+     "l": 4,
+     "games": "31:39",
+     "diff": "-8",
+     "pts": "6:8"
     },
     {
      "rank": 6,
@@ -585,13 +585,13 @@
     {
      "rank": 2,
      "team": "TuS Metzingen",
-     "m": 5,
-     "w": 4,
+     "m": 6,
+     "w": 5,
      "d": 1,
      "l": 0,
-     "games": "29:15",
-     "diff": "+14",
-     "pts": "9:1"
+     "games": "35:15",
+     "diff": "+20",
+     "pts": "11:1"
     },
     {
      "rank": 3,
@@ -640,13 +640,13 @@
     {
      "rank": 7,
      "team": "VfL Dettenhausen II",
-     "m": 5,
+     "m": 6,
      "w": 0,
      "d": 0,
-     "l": 5,
-     "games": "9:30",
-     "diff": "-21",
-     "pts": "0:10"
+     "l": 6,
+     "games": "9:36",
+     "diff": "-27",
+     "pts": "0:12"
     }
    ]
   }
@@ -1246,7 +1246,5 @@
    "u": ""
   }
  ],
- "warnings": [
-  "2. Mannschaft: Abruf fehlgeschlagen: https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/groupPage?championship=SK+Bez.+AL+26%2F27&group=528659"
- ]
+ "warnings": []
 }
