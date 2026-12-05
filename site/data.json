@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:54:24+00:00",
+ "updated": "2026-12-05T10:38:00+00:00",
  "season": "2026/27",
  "clubName": "TSV Dettingen",
  "clubUrl": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubInfoDisplay?club=3939",
@@ -407,25 +407,25 @@
     },
     {
      "rank": 4,
-     "team": "TuS Metzingen V",
+     "team": "TSV Sondelfingen III",
      "m": 6,
      "w": 3,
      "d": 0,
      "l": 3,
-     "games": "35:41",
-     "diff": "-6",
+     "games": "43:33",
+     "diff": "+10",
      "pts": "6:6"
     },
     {
      "rank": 5,
-     "team": "TSV Sondelfingen III",
-     "m": 5,
-     "w": 2,
+     "team": "TuS Metzingen V",
+     "m": 7,
+     "w": 3,
      "d": 0,
-     "l": 3,
-     "games": "34:32",
-     "diff": "+2",
-     "pts": "4:6"
+     "l": 4,
+     "games": "36:50",
+     "diff": "-14",
+     "pts": "6:8"
     },
     {
      "rank": 6,
@@ -1246,7 +1246,5 @@
    "u": ""
   }
  ],
- "warnings": [
-  "4. Mannschaft: Tabelle nicht gefunden"
- ]
+ "warnings": []
 }
