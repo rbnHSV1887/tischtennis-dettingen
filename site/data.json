@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:56:47+00:00",
+ "updated": "2026-12-05T00:54:24+00:00",
  "season": "2026/27",
  "clubName": "TSV Dettingen",
  "clubUrl": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubInfoDisplay?club=3939",
@@ -473,6 +473,17 @@
    "table": [
     {
      "rank": 1,
+     "team": "TTV Reicheneck II",
+     "m": 6,
+     "w": 5,
+     "d": 1,
+     "l": 0,
+     "games": "43:17",
+     "diff": "+26",
+     "pts": "11:1"
+    },
+    {
+     "rank": 2,
      "team": "SV Tübingen IV",
      "m": 7,
      "w": 4,
@@ -483,26 +494,15 @@
      "pts": "10:4"
     },
     {
-     "rank": 2,
-     "team": "TTV Reicheneck II",
-     "m": 5,
-     "w": 4,
-     "d": 1,
-     "l": 0,
-     "games": "35:15",
-     "diff": "+20",
-     "pts": "9:1"
-    },
-    {
      "rank": 3,
      "team": "TSV Sickenhausen III",
-     "m": 6,
+     "m": 7,
      "w": 4,
      "d": 1,
-     "l": 1,
-     "games": "41:19",
-     "diff": "+22",
-     "pts": "9:3"
+     "l": 2,
+     "games": "43:27",
+     "diff": "+16",
+     "pts": "9:5"
     },
     {
      "rank": 4,
@@ -1246,5 +1246,7 @@
    "u": ""
   }
  ],
- "warnings": []
+ "warnings": [
+  "4. Mannschaft: Tabelle nicht gefunden"
+ ]
 }
