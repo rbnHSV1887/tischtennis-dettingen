@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:24:07+00:00",
+ "updated": "2026-12-06T03:12:23+00:00",
  "season": "2026/27",
  "clubName": "TSV Dettingen",
  "clubUrl": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubInfoDisplay?club=3939",
@@ -53,6 +53,17 @@
     },
     {
      "rank": 3,
+     "team": "TSV Gomaringen",
+     "m": 7,
+     "w": 4,
+     "d": 0,
+     "l": 3,
+     "games": "49:43",
+     "diff": "+6",
+     "pts": "8:6"
+    },
+    {
+     "rank": 4,
      "team": "TSV Dormettingen",
      "m": 6,
      "w": 3,
@@ -63,29 +74,7 @@
      "pts": "6:6"
     },
     {
-     "rank": 4,
-     "team": "TSV Gomaringen",
-     "m": 6,
-     "w": 3,
-     "d": 0,
-     "l": 3,
-     "games": "40:39",
-     "diff": "+1",
-     "pts": "6:6"
-    },
-    {
      "rank": 5,
-     "team": "TSV Sondelfingen",
-     "m": 6,
-     "w": 3,
-     "d": 0,
-     "l": 3,
-     "games": "32:43",
-     "diff": "-11",
-     "pts": "6:6"
-    },
-    {
-     "rank": 6,
      "team": "SV Tübingen",
      "m": 7,
      "w": 3,
@@ -93,6 +82,17 @@
      "l": 4,
      "games": "41:45",
      "diff": "-4",
+     "pts": "6:8"
+    },
+    {
+     "rank": 6,
+     "team": "TSV Sondelfingen",
+     "m": 7,
+     "w": 3,
+     "d": 0,
+     "l": 4,
+     "games": "36:52",
+     "diff": "-16",
      "pts": "6:8"
     },
     {
@@ -326,25 +326,25 @@
     },
     {
      "rank": 7,
-     "team": "TSV Dettingen III",
-     "m": 7,
-     "w": 1,
-     "d": 1,
-     "l": 5,
-     "games": "20:59",
-     "diff": "-39",
-     "pts": "3:11"
+     "team": "TB Metzingen II",
+     "m": 8,
+     "w": 2,
+     "d": 0,
+     "l": 6,
+     "games": "41:59",
+     "diff": "-18",
+     "pts": "4:12"
     },
     {
      "rank": 8,
-     "team": "TB Metzingen II",
-     "m": 7,
+     "team": "TSV Dettingen III",
+     "m": 8,
      "w": 1,
-     "d": 0,
+     "d": 1,
      "l": 6,
-     "games": "32:57",
-     "diff": "-25",
-     "pts": "2:12",
+     "games": "22:68",
+     "diff": "-46",
+     "pts": "3:13",
      "mark": "down"
     },
     {
@@ -1192,9 +1192,9 @@
    "lg": "E KLA",
    "h": "TB Metzingen II",
    "a": "TSV Dettingen III",
-   "r": "",
+   "r": "9:2",
    "n": "",
-   "u": ""
+   "u": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubMeetingReport?meeting=16124577&championship=SK+Bez.+AL+26%2F27&club=3939&group=528666"
   },
   {
    "d": "2026-12-09",
