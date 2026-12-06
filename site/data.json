@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:22:44+00:00",
+ "updated": "2026-12-06T21:49:00+00:00",
  "season": "2026/27",
  "clubName": "TSV Dettingen",
  "clubUrl": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubInfoDisplay?club=3939",
@@ -65,16 +65,27 @@
     {
      "rank": 4,
      "team": "TSV Dormettingen",
-     "m": 6,
+     "m": 7,
      "w": 3,
      "d": 0,
-     "l": 3,
-     "games": "39:34",
-     "diff": "+5",
-     "pts": "6:6"
+     "l": 4,
+     "games": "45:43",
+     "diff": "+2",
+     "pts": "6:8"
     },
     {
      "rank": 5,
+     "team": "TSV Nusplingen II",
+     "m": 7,
+     "w": 3,
+     "d": 0,
+     "l": 4,
+     "games": "48:50",
+     "diff": "-2",
+     "pts": "6:8"
+    },
+    {
+     "rank": 6,
      "team": "SV Tübingen",
      "m": 7,
      "w": 3,
@@ -85,7 +96,7 @@
      "pts": "6:8"
     },
     {
-     "rank": 6,
+     "rank": 7,
      "team": "TSV Sondelfingen",
      "m": 7,
      "w": 3,
@@ -93,18 +104,7 @@
      "l": 4,
      "games": "36:52",
      "diff": "-16",
-     "pts": "6:8"
-    },
-    {
-     "rank": 7,
-     "team": "TSV Nusplingen II",
-     "m": 6,
-     "w": 2,
-     "d": 0,
-     "l": 4,
-     "games": "39:44",
-     "diff": "-5",
-     "pts": "4:8",
+     "pts": "6:8",
      "mark": "rdown"
     },
     {
