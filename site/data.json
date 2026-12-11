@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:35:51+00:00",
+ "updated": "2026-12-11T01:33:48+00:00",
  "season": "2026/27",
  "clubName": "TSV Dettingen",
  "clubUrl": "https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubInfoDisplay?club=3939",
@@ -1314,5 +1314,13 @@
    "u": ""
   }
  ],
- "warnings": []
+ "warnings": [
+  "Spielplan: Abruf fehlgeschlagen: https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/clubMeetings?club=3939&searchType=1&searchTimeRangeFrom=01.08.2026&searchTimeRangeTo=31.07.2027&selectedTeamId=WONoSelectionString&searchMeetings=Suchen",
+  "1. Mannschaft: Abruf fehlgeschlagen: https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/groupPage?championship=SK+Bez.+AL+26%2F27&group=529958",
+  "2. Mannschaft: Abruf fehlgeschlagen: https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/groupPage?championship=SK+Bez.+AL+26%2F27&group=528659",
+  "3. Mannschaft: Abruf fehlgeschlagen: https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/groupPage?championship=SK+Bez.+AL+26%2F27&group=528666",
+  "4. Mannschaft: Abruf fehlgeschlagen: https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/groupPage?championship=SK+Bez.+AL+26%2F27&group=528667",
+  "5. Mannschaft (3er): Abruf fehlgeschlagen: https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/groupPage?championship=SK+Bez.+AL+26%2F27&group=528672",
+  "Senioren 40: Abruf fehlgeschlagen: https://ttbw.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/groupPage?championship=SK+Bez.+AL+26%2F27&group=528676"
+ ]
 }
