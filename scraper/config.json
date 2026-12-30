@@ -81,6 +81,9 @@
     "contact": "Iosif Toulkeridis",
     "email": "tischtennis@tsvdettingen-erms.de",
     "instagram": "tsvdettingentischtennis",
-    "training": []
+    "training": [
+      { "day": "Mittwoch", "time": "18:00–22:00 Uhr", "group": "Alle" },
+      { "day": "Freitag", "time": "18:00–22:00 Uhr", "group": "Alle" }
+    ]
   }
 }
